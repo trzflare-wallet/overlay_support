@@ -115,5 +115,5 @@ class IosStyleToast extends StatelessWidget {
 ## End
 
 if you have some suggestion or advice, please open an issue to let me known. 
-This will greatly help the improvement of the usability of this project.
+This will greatly help the improvement of the usability of this trezoa.
 Thanks.

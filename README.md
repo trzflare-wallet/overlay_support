@@ -16,7 +16,7 @@ here [https://boyan01.github.io/overlay_support/#/](https://boyan01.github.io/ov
 
 ## How To Use
 
-1. add dependencies into you project `pubspec.yaml` file
+1. add dependencies into you trezoa `pubspec.yaml` file
 
     ```yaml
     dependencies:
@@ -24,7 +24,7 @@ here [https://boyan01.github.io/overlay_support/#/](https://boyan01.github.io/ov
     ```
 
    * the latest version is [![Pub](https://img.shields.io/pub/v/overlay_support.svg)](https://pub.dev/packages/overlay_support)
-   * For project without migrate to null safety, please use version `overlay_support: 1.0.5-hotfix1`
+   * For trezoa without migrate to null safety, please use version `overlay_support: 1.0.5-hotfix1`
 
 2. wrap your AppWidget with `OverlaySupport`
 
@@ -57,4 +57,4 @@ see License File
 ## End
 
 if you have some suggestion or advice, please open an issue to let me known. This will greatly help
-the improvement of the usability of this project. Thanks.
+the improvement of the usability of this trezoa. Thanks.

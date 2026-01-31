@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.15)
-project(overlay_support_example LANGUAGES CXX)
+trezoa(overlay_support_example LANGUAGES CXX)
 
 set(BINARY_NAME "overlay_support_example")
 
